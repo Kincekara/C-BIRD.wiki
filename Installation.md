@@ -2,10 +2,10 @@
 
 If you don't have an account on [Terra](https://terra.bio), you must first set up a Google Cloud and Terra account. You can find more information [here](https://support.terra.bio/hc/en-us/categories/360005881492-Getting-Started).
 
-If you are already a Terra user, you can find C-BIRD in this [Dockstore link](https://dockstore.org/workflows/github.com/Kincekara/C-BIRD/cbird-workflow:main?tab=info). You can add C-BIRD to your workflows by clicking the Terra button on the top right. Please follow the dependencies page after installation for the necessary files and databases.
+If you are already a Terra user, you can find C-BIRD in this [Dockstore link](https://dockstore.org/workflows/github.com/Kincekara/C-BIRD/cbird-workflow:main?tab=info). You can add C-BIRD to your workflows by clicking the Terra button on the top right. Please check the files and databases section for other requirements.
 
 # Local Installation
-## WDL requirements
+## Dependencies
 WDL workflows need a workflow engine and a containerization solution to run. You must install one of the workflow engines and container runtimes below into a Unix-based operating system. Please note that C-BIRD tested with Cromwell and uDocker in our local HPC, and running instructions will be given for Cromwell. 
 
 Workflow engines:
