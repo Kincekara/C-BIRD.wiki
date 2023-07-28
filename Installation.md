@@ -32,13 +32,13 @@ You can get C-BIRD via git.
 
 **3. Mash Sketch:** C-BIRD uses a curated mash sketch for identification that you can download [here](https://drive.google.com/file/d/1OH5UXvNnBWWLMNsKwz3QwGFB2RML8HV_/view?usp=share_link). Please do not try to use your own sketch. If the target organism is not part of the sketch, you won't see a predicted organism in the results. However, you can still see the top taxon in Bracken's results.
 
-**4. NCBI's AmrFinderPlus database:** Since the database structure changed in new versions of AMRFinder Plus, C-BIRD cannot use a database later than [2022-10-11.2](https://ftp.ncbi.nlm.nih.gov/pathogen/Antimicrobial_resistance/AMRFinderPlus/database/3.10/2022-10-11.2/). This will be fixed in next version. Database should be a compressed archive (tar.gz) as input. 
+**4. NCBI's AmrFinderPlus database:** Since the database structure changed in new versions of AMRFinder Plus, C-BIRD cannot use a database later than [2022-10-11.2](https://ftp.ncbi.nlm.nih.gov/pathogen/Antimicrobial_resistance/AMRFinderPlus/database/3.10/2022-10-11.2/). This will be fixed in next version. The database should be a compressed archive (tar.gz) as input. 
 
-**5. PlasmidFinder database**: Database should be a compressed archive (tar.gz) as input. The latest database can be found [here](https://bitbucket.org/genomicepidemiology/plasmidfinder_db/src/master/). You may need KMA to index the files.
+**5. PlasmidFinder database**: The database should be a compressed archive (tar.gz) as input. The latest database can be found [here](https://bitbucket.org/genomicepidemiology/plasmidfinder_db/src/master/). You may need KMA to index the files.
 
-**6. NCBI's genome statistics**: The latest genome size statistics can be found [here](https://ftp.ncbi.nlm.nih.gov/genomes/ASSEMBLY_REPORTS/species_genome_size.txt.gz). Please use uncompressed text file as input.
+**6. NCBI's genome statistics**: The latest genome size statistics can be found [here](https://ftp.ncbi.nlm.nih.gov/genomes/ASSEMBLY_REPORTS/species_genome_size.txt.gz). Please use an uncompressed text file as input.
 
-**7. Adapters fasta (Optional)**: You can specify adapter sequences to be trimmed. If C-BIRD cannot find this file, it uses auto-detection for PE reads.
+**7. Adapters fasta (Optional)**: You can specify adapter sequences to be trimmed. If C-BIRD cannot find this file, it activates auto-detection for PE reads.
 
-**8. Target genes fasta (Optional)**: If you are seeking for new genes or any pretein sequences, you can it as an input to C-BIRD. This file should be fasta formated protein sequence(s). 
+**8. Target genes fasta (Optional)**: If you are seeking new genes or any protein sequences, you can use it as an input to C-BIRD. This file should be fasta formatted protein sequence(s). 
 
