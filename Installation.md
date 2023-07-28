@@ -6,7 +6,7 @@ If you are already a Terra user, you can find C-BIRD in this [Dockstore link](ht
 
 # Local Installation
 ## WDL requirements
-WDL workflows need a workflow engine and a containerization solution to run. You must install one of the workflow engines and container platforms below into a Unix-based operating system. C-BIRD tested with Cromwell and uDocker on HPC, but other combinations can also work. 
+WDL workflows need a workflow engine and a containerization solution to run. You must install one of the workflow engines and container runtimes below into a Unix-based operating system. Please note that C-BIRD tested with Cromwell and uDocker in our local HPC, and running instructions will be given for Cromwell. 
 
 Workflow engines:
 * [Cromwell](https://cromwell.readthedocs.io/en/stable/) 84 or higher
@@ -19,5 +19,6 @@ Container runtimes:
 _**Notes**: Cromwell requires Java 11 runtime environment. Miniwdl requires Python 3.6. uDocker is an alternate container runtime that can execute docker containers without root privileges._
 
 ## Getting C-BIRD
+You can get C-BIRD via git.
 
 `git clone https://github.com/Kincekara/C-BIRD.git`
