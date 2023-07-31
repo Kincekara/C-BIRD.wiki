@@ -27,7 +27,9 @@ sample1 /path_to_sample1_read1.fastq.gz /path_to_sample1_read2.fastq.gz
 sample2 /path_to_sample2_read1.fastq.gz /path_to_sample2_read2.fastq.gz
 ...
 ```
-Now you are ready to run multiBIRD. Assuming you use Cromwell as a workflow engine:
+Now you are ready to run multiBIRD. 
+
+### cromwell
 
 `java -Dconfig.file={path_to_cromwell_config} -jar {path_to_cromwell} run /path_to/C-BIRD/workflows/wf_multi_bird.wdl -i inputs.json |& tee multibird.log`
 
@@ -36,4 +38,10 @@ You can collect the summary reports via bash.
 
 _E.g._ `find . -name '*_html_report.html' -exec cp {} . \;`
 
-A batch result can be obtained from the logs, and you can get an Excel file that mimics Terra tables. A Python script example is given in the scripts folder for this purpose. Also, you can find a bash script that wraps everything. 
+**Note:** A batch result can be obtained from the logs, and you can get an Excel file that mimics Terra tables. A Python script example is given in the scripts folder for this purpose. Also, you can find a bash script that wraps everything. 
+
+### miniwdl
+
+`miniwdl run /path_to/C-BIRD/workflows/wf_multi_bird.wdl -i inputs.json`
+
+Check [miniwdl](https://github.com/chanzuckerberg/miniwdl) documentation for more information.
