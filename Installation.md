@@ -24,7 +24,7 @@ You can get C-BIRD via git.
 `git clone https://github.com/Kincekara/C-BIRD.git`
 
 # Required files
-**For a quick start, you can collect the required files from** [here](https://drive.google.com/drive/folders/1sBrTg58KBn8elPrCw273jOQwtnGz1S4m?usp=drive_link) (except Kraken2/Bracken database). 
+:point_right: **For a quick start, you can collect the required files from** [here](https://drive.google.com/drive/folders/1sBrTg58KBn8elPrCw273jOQwtnGz1S4m?usp=drive_link) (except Kraken2/Bracken database). Terra users, you can upload required files into your workspace and use them as workspace data. 
 
 **1. Kraken2/Bracken database:** C-BIRD uses Kraken2 and Bracken for profiling the reads. Please use a precompiled RefSeq database on [Ben Langmead's page](https://benlangmead.github.io/aws-indexes/k2). Those packages contain a Kraken 2 database along with Bracken database builts. If you want to use your own database, you need to add Bracken databases to your compressed database file. The standard-8 package is recommended for an efficient runtime.
  
