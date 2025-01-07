@@ -1,4 +1,20 @@
 ## Installation ##
+**1. Install miniwdl**
+- via PyPI: `pip3 install miniwdl`<br>
+  or <br>
+- via conda: `conda install -c conda-forge miniwdl`
+
+**2. Download or clone C-BIRD**
+
+- `wget https://github.com/Kincekara/C-BIRD/archive/refs/tags/2.0.0.tar.gz`<br>
+  `tar -xvf 2.0.0.tar.gz`<br>
+or<br>
+- `git clone https://github.com/Kincekara/C-BIRD.git`
+
+**3. Download required databases**
+- `wget https://genome-idx.s3.amazonaws.com/kraken/k2_standard_20240904.tar.gz`
+- `wget https://zenodo.org/api/records/5571251/files/checkm2_database.tar.gz/content`
+
 
 ## Inputs ##
 JSON for all inputs of C-BIRD
