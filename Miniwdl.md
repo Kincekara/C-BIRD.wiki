@@ -1,4 +1,6 @@
- ## Inputs ##
+## Installation ##
+
+## Inputs ##
 JSON for all inputs of C-BIRD
 ```
 {
