@@ -6,11 +6,11 @@ C-BIRD is written in [Workflow Description Language (WDL)](https://github.com/op
 
 * Adapter removal, quality filtering, and base trimming
 * PhiX cleaning
-* Normalization (disabled in default)
-* Taxonomic profiling of reads (for contamination screening)
+* Normalization
+* Taxonomic profiling of reads
 * _De Novo_ assembly
 * Assembly evaluation
-* Genomic data quality assessment
+* Assembly quality assessment
 * Bacterial identification
 * MLST Typing
 * Antimicrobial resistance, stress, and hypervirulence gene detection
