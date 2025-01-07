@@ -1,23 +1,7 @@
-## Installation ##
-**1. Install miniwdl**
-- via PyPI: `pip3 install miniwdl`<br>
-  or <br>
-- via conda: `conda install -c conda-forge miniwdl`
-
-**2. Download or clone C-BIRD**
-
-- `wget https://github.com/Kincekara/C-BIRD/archive/refs/tags/2.0.0.tar.gz`<br>
-  `tar -xvf 2.0.0.tar.gz`<br>
-or<br>
-- `git clone https://github.com/Kincekara/C-BIRD.git`
-
-**3. Download required databases**
-- `wget https://genome-idx.s3.amazonaws.com/kraken/k2_standard_20240904.tar.gz`
-- `wget https://zenodo.org/api/records/5571251/files/checkm2_database.tar.gz/content`
-
-
 ## Inputs ##
-JSON for all inputs of C-BIRD
+Please check optional and required input definitions from the Terra page. JSON inputs for C-BIRD and MultiBIRD are below.
+
+**JSON for all inputs of C-BIRD**
 ```
 {
   "cbird_workflow.read1": "/path/to/first/fastq/file",
@@ -42,7 +26,7 @@ JSON for all inputs of C-BIRD
 }
 ```
 
-JSON for all inputs of multiBIRD
+**JSON for all inputs of multiBIRD**
 ```
 {
   "multibird.inputSamplesFile": "/path/to/samples.tsv",
