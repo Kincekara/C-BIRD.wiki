@@ -1,5 +1,5 @@
 ## Inputs ##
-Please check optional and required input definitions from the Terra page. JSON inputs for C-BIRD and MultiBIRD are below.
+Please check optional and required input definitions from the [Terra page](https://github.com/Kincekara/C-BIRD/wiki/Terra). JSON templates for C-BIRD and MultiBIRD inputs are given below.
 
 **JSON for all inputs of C-BIRD**
 ```
