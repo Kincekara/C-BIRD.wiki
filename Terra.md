@@ -24,16 +24,16 @@ CheckM2 database: [Download](https://zenodo.org/api/records/5571251/files/checkm
 | `minimum_total_reads` | Minimum total reads required for starting analysis (default: 30000). The samples that have lower read counts will be omitted. |
 
 ### Report related inputs ###
-Inputs below are related to the plain report which will be desired for certain situations. When the `labid` exists, the pipeline creates a .`docx` report which is similar to a basic HTML report.  HTML reports are independent of these inputs. 
+The inputs below are related to the plain report, which will be desired in certain situations. `labid` is required to create a plain `.docx` report. Each logo and header line is optional and they can be used in various ways to create desired style. HTML reports are independent of these inputs and will be created even if `labid` does not exist.
 | Input | Description |
 | --- | --- |
 | `labid` | Laboratory ID which will be placed on plain report. It is required for plain report creation. |
-| `report_logo1` | logo that will be placed on the left side of the header (optional) |
-| `report_logo2` | logo that will be placed on the right side of the header (optional) |
+| `report_logo1` | logo that will be placed on the left side of the header 1.15"x1.15" (optional) |
+| `report_logo2` | logo that will be placed on the right side of the header 1.15"x1.15" (optional) |
 | `header_line1` | First line of the plain report header (optional) |
 | `header_line2` | Second line of the plain report header (optional) |
 | `header_line3` | Third line of the plain report header (optional) |
 | `header_line4` | Fourth line of the plain report header (optional) |
 | `header_line5` | Fifth line of the plain report header (optional) |
 | `header_line6` | Sixth line of the plain report header (optional) |
-| `report_disclaimer` | A disclaimer text to be placed on the plain report. It should be a `.txt.` file (optional) |
+| `report_disclaimer` | A disclaimer text to be placed on the plain report. It should be a `.txt` file (optional) |
